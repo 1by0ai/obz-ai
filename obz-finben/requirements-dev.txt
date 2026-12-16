@@ -1,0 +1,8 @@
+# Quick checks on a laptop or CI (CPU only, no GPU, no model weights): pip install -r requirements-dev.txt
+# Versions match requirements.lock.
+datasets==5.2.0
+numpy==2.3.5
+scikit-learn==1.9.1
+httpx==0.29.0
+pytest>=8
+ruff
