@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+# run outputs and model files never belong in git
+outputs/
+results/
+logs/
+*.safetensors
+*.bin

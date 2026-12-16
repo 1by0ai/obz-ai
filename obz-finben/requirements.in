@@ -1,0 +1,8 @@
+# vllm is installed first (it pins torch); everything else is constrained to that torch.
+# requirements.lock is the exact environment the reported results were produced in.
+vllm
+transformers
+datasets
+scikit-learn
+httpx
+boto3
